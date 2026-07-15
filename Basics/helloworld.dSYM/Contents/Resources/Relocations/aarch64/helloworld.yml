@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/junee/Documents/c++study/cpp_study/Basics/helloworld'
+relocations:     []
+...
